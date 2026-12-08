@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T00:21:04+01:00",
+ "generated": "2026-12-09T00:21:24+01:00",
  "window_days": 90,
  "measured_from": "2026-10-20",
  "sla": {
@@ -17,11 +17,6 @@
    "status": "operational",
    "checks": 0,
    "days": [
-    {
-     "date": "2026-09-09",
-     "status": "nodata",
-     "explanation": null
-    },
     {
      "date": "2026-09-10",
      "status": "nodata",
@@ -662,6 +657,15 @@
      "degraded_minutes": 0,
      "maintenance_minutes": 0,
      "explanation": null
+    },
+    {
+     "date": "2026-12-08",
+     "status": "ok",
+     "uptime": 100.0,
+     "down_minutes": 0,
+     "degraded_minutes": 0,
+     "maintenance_minutes": 0,
+     "explanation": null
     }
    ]
   },
@@ -669,15 +673,10 @@
    "id": "nettbutikk",
    "name": "Nettbutikk",
    "description": "Shopware driftet av Flow",
-   "uptime_90d": 99.967,
+   "uptime_90d": 99.968,
    "status": "operational",
    "checks": 16,
    "days": [
-    {
-     "date": "2026-09-09",
-     "status": "nodata",
-     "explanation": null
-    },
     {
      "date": "2026-09-10",
      "status": "nodata",
@@ -1318,6 +1317,15 @@
      "degraded_minutes": 0,
      "maintenance_minutes": 0,
      "explanation": null
+    },
+    {
+     "date": "2026-12-08",
+     "status": "maintenance",
+     "uptime": 100.0,
+     "down_minutes": 0,
+     "degraded_minutes": 0,
+     "maintenance_minutes": 30,
+     "explanation": null
     }
    ]
   },
@@ -1329,11 +1337,6 @@
    "status": "operational",
    "checks": 1,
    "days": [
-    {
-     "date": "2026-09-09",
-     "status": "nodata",
-     "explanation": null
-    },
     {
      "date": "2026-09-10",
      "status": "nodata",
@@ -1968,6 +1971,15 @@
     },
     {
      "date": "2026-12-07",
+     "status": "ok",
+     "uptime": 100.0,
+     "down_minutes": 0,
+     "degraded_minutes": 0,
+     "maintenance_minutes": 0,
+     "explanation": null
+    },
+    {
+     "date": "2026-12-08",
      "status": "ok",
      "uptime": 100.0,
      "down_minutes": 0,
@@ -1986,11 +1998,6 @@
    "checks": 1,
    "days": [
     {
-     "date": "2026-09-09",
-     "status": "nodata",
-     "explanation": null
-    },
-    {
      "date": "2026-09-10",
      "status": "nodata",
      "explanation": null
@@ -2624,6 +2631,15 @@
     },
     {
      "date": "2026-12-07",
+     "status": "ok",
+     "uptime": 100.0,
+     "down_minutes": 0,
+     "degraded_minutes": 0,
+     "maintenance_minutes": 0,
+     "explanation": null
+    },
+    {
+     "date": "2026-12-08",
      "status": "ok",
      "uptime": 100.0,
      "down_minutes": 0,
