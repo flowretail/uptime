@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T00:21:36+01:00",
+ "generated": "2026-12-13T00:21:30+01:00",
  "window_days": 90,
  "measured_from": "2026-10-20",
  "sla": {
@@ -17,11 +17,6 @@
    "status": "operational",
    "checks": 0,
    "days": [
-    {
-     "date": "2026-09-13",
-     "status": "nodata",
-     "explanation": null
-    },
     {
      "date": "2026-09-14",
      "status": "nodata",
@@ -678,6 +673,15 @@
      "degraded_minutes": 0,
      "maintenance_minutes": 0,
      "explanation": null
+    },
+    {
+     "date": "2026-12-12",
+     "status": "ok",
+     "uptime": 100.0,
+     "down_minutes": 0,
+     "degraded_minutes": 0,
+     "maintenance_minutes": 0,
+     "explanation": null
     }
    ]
   },
@@ -685,15 +689,10 @@
    "id": "nettbutikk",
    "name": "Nettbutikk",
    "description": "Shopware driftet av Flow",
-   "uptime_90d": 99.935,
+   "uptime_90d": 99.936,
    "status": "operational",
    "checks": 16,
    "days": [
-    {
-     "date": "2026-09-13",
-     "status": "nodata",
-     "explanation": null
-    },
     {
      "date": "2026-09-14",
      "status": "nodata",
@@ -1350,6 +1349,15 @@
      "degraded_minutes": 0,
      "maintenance_minutes": 0,
      "explanation": null
+    },
+    {
+     "date": "2026-12-12",
+     "status": "ok",
+     "uptime": 100.0,
+     "down_minutes": 0,
+     "degraded_minutes": 0,
+     "maintenance_minutes": 0,
+     "explanation": null
     }
    ]
   },
@@ -1361,11 +1369,6 @@
    "status": "operational",
    "checks": 1,
    "days": [
-    {
-     "date": "2026-09-13",
-     "status": "nodata",
-     "explanation": null
-    },
     {
      "date": "2026-09-14",
      "status": "nodata",
@@ -2022,6 +2025,15 @@
      "degraded_minutes": 0,
      "maintenance_minutes": 0,
      "explanation": null
+    },
+    {
+     "date": "2026-12-12",
+     "status": "ok",
+     "uptime": 100.0,
+     "down_minutes": 0,
+     "degraded_minutes": 0,
+     "maintenance_minutes": 0,
+     "explanation": null
     }
    ]
   },
@@ -2029,15 +2041,10 @@
    "id": "atlas",
    "name": "Flow Atlas",
    "description": "PIM og DAM",
-   "uptime_90d": 99.955,
+   "uptime_90d": 99.956,
    "status": "operational",
    "checks": 1,
    "days": [
-    {
-     "date": "2026-09-13",
-     "status": "nodata",
-     "explanation": null
-    },
     {
      "date": "2026-09-14",
      "status": "nodata",
@@ -2688,6 +2695,15 @@
     },
     {
      "date": "2026-12-11",
+     "status": "ok",
+     "uptime": 100.0,
+     "down_minutes": 0,
+     "degraded_minutes": 0,
+     "maintenance_minutes": 0,
+     "explanation": null
+    },
+    {
+     "date": "2026-12-12",
      "status": "ok",
      "uptime": 100.0,
      "down_minutes": 0,
