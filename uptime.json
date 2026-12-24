@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T00:21:54+01:00",
+ "generated": "2026-12-25T00:21:07+01:00",
  "window_days": 90,
  "measured_from": "2026-10-20",
  "sla": {
@@ -17,11 +17,6 @@
    "status": "operational",
    "checks": 0,
    "days": [
-    {
-     "date": "2026-09-25",
-     "status": "nodata",
-     "explanation": null
-    },
     {
      "date": "2026-09-26",
      "status": "nodata",
@@ -726,6 +721,15 @@
      "degraded_minutes": 0,
      "maintenance_minutes": 0,
      "explanation": null
+    },
+    {
+     "date": "2026-12-24",
+     "status": "ok",
+     "uptime": 100.0,
+     "down_minutes": 0,
+     "degraded_minutes": 0,
+     "maintenance_minutes": 0,
+     "explanation": null
     }
    ]
   },
@@ -737,11 +741,6 @@
    "status": "operational",
    "checks": 16,
    "days": [
-    {
-     "date": "2026-09-25",
-     "status": "nodata",
-     "explanation": null
-    },
     {
      "date": "2026-09-26",
      "status": "nodata",
@@ -1446,6 +1445,15 @@
      "degraded_minutes": 24,
      "maintenance_minutes": 0,
      "explanation": null
+    },
+    {
+     "date": "2026-12-24",
+     "status": "degraded",
+     "uptime": 99.918,
+     "down_minutes": 0,
+     "degraded_minutes": 14,
+     "maintenance_minutes": 0,
+     "explanation": null
     }
    ]
   },
@@ -1457,11 +1465,6 @@
    "status": "operational",
    "checks": 1,
    "days": [
-    {
-     "date": "2026-09-25",
-     "status": "nodata",
-     "explanation": null
-    },
     {
      "date": "2026-09-26",
      "status": "nodata",
@@ -2166,6 +2169,15 @@
      "degraded_minutes": 0,
      "maintenance_minutes": 0,
      "explanation": null
+    },
+    {
+     "date": "2026-12-24",
+     "status": "ok",
+     "uptime": 100.0,
+     "down_minutes": 0,
+     "degraded_minutes": 0,
+     "maintenance_minutes": 0,
+     "explanation": null
     }
    ]
   },
@@ -2177,11 +2189,6 @@
    "status": "operational",
    "checks": 1,
    "days": [
-    {
-     "date": "2026-09-25",
-     "status": "nodata",
-     "explanation": null
-    },
     {
      "date": "2026-09-26",
      "status": "nodata",
@@ -2880,6 +2887,15 @@
     },
     {
      "date": "2026-12-23",
+     "status": "ok",
+     "uptime": 100.0,
+     "down_minutes": 0,
+     "degraded_minutes": 0,
+     "maintenance_minutes": 0,
+     "explanation": null
+    },
+    {
+     "date": "2026-12-24",
      "status": "ok",
      "uptime": 100.0,
      "down_minutes": 0,
