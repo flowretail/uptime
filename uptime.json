@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T00:20:51+01:00",
+ "generated": "2026-12-29T00:20:21+01:00",
  "window_days": 90,
  "measured_from": "2026-10-20",
  "sla": {
@@ -17,11 +17,6 @@
    "status": "operational",
    "checks": 0,
    "days": [
-    {
-     "date": "2026-09-29",
-     "status": "nodata",
-     "explanation": null
-    },
     {
      "date": "2026-09-30",
      "status": "nodata",
@@ -742,6 +737,15 @@
      "degraded_minutes": 0,
      "maintenance_minutes": 0,
      "explanation": null
+    },
+    {
+     "date": "2026-12-28",
+     "status": "ok",
+     "uptime": 100.0,
+     "down_minutes": 0,
+     "degraded_minutes": 0,
+     "maintenance_minutes": 0,
+     "explanation": null
     }
    ]
   },
@@ -749,15 +753,10 @@
    "id": "nettbutikk",
    "name": "Nettbutikk",
    "description": "Shopware driftet av Flow",
-   "uptime_90d": 99.945,
+   "uptime_90d": 99.946,
    "status": "operational",
    "checks": 16,
    "days": [
-    {
-     "date": "2026-09-29",
-     "status": "nodata",
-     "explanation": null
-    },
     {
      "date": "2026-09-30",
      "status": "nodata",
@@ -1478,6 +1477,15 @@
      "degraded_minutes": 0,
      "maintenance_minutes": 0,
      "explanation": null
+    },
+    {
+     "date": "2026-12-28",
+     "status": "ok",
+     "uptime": 100.0,
+     "down_minutes": 0,
+     "degraded_minutes": 0,
+     "maintenance_minutes": 0,
+     "explanation": null
     }
    ]
   },
@@ -1489,11 +1497,6 @@
    "status": "operational",
    "checks": 1,
    "days": [
-    {
-     "date": "2026-09-29",
-     "status": "nodata",
-     "explanation": null
-    },
     {
      "date": "2026-09-30",
      "status": "nodata",
@@ -2214,6 +2217,15 @@
      "degraded_minutes": 0,
      "maintenance_minutes": 0,
      "explanation": null
+    },
+    {
+     "date": "2026-12-28",
+     "status": "ok",
+     "uptime": 100.0,
+     "down_minutes": 0,
+     "degraded_minutes": 0,
+     "maintenance_minutes": 0,
+     "explanation": null
     }
    ]
   },
@@ -2225,11 +2237,6 @@
    "status": "operational",
    "checks": 1,
    "days": [
-    {
-     "date": "2026-09-29",
-     "status": "nodata",
-     "explanation": null
-    },
     {
      "date": "2026-09-30",
      "status": "nodata",
@@ -2944,6 +2951,15 @@
     },
     {
      "date": "2026-12-27",
+     "status": "ok",
+     "uptime": 100.0,
+     "down_minutes": 0,
+     "degraded_minutes": 0,
+     "maintenance_minutes": 0,
+     "explanation": null
+    },
+    {
+     "date": "2026-12-28",
      "status": "ok",
      "uptime": 100.0,
      "down_minutes": 0,
